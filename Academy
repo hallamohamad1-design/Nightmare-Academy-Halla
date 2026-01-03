@@ -1,0 +1,7 @@
+cd C:\Users\Halla\horror-escape-app
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/hallamohamad1-design/Nightmare-Academy-Halla.git
+git push -u origin main
